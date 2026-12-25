@@ -4,22 +4,24 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>AtlasPeak Travel | Book a Trip</title>
+  <link rel="stylesheet" href="CSS/styles.css">
+  <link rel="stylesheet" href="CSS/book-a-trip.css">
 </head>
 <body>
-  <header>
+  <header class="site-header">
     <p>AtlasPeak Travel</p>
-    <nav>
-      <ul>
+    <nav class="navbar">
+      <ul class="nav-links">
         <li><a href="index.html">Home</a></li>
         <li><a href="destinations.html">Destinations</a></li>
         <li><a href="packages.html">Packages</a></li>
-        <li><a href="book-a-trip.html">Book a Trip</a></li>
+        <li><a href="book-a-trip.html" aria-current="page">Book a Trip</a></li>
         <li><a href="about.html">About</a></li>
         <li><a href="contact.html">Contact</a></li>
       </ul>
     </nav>
   </header>
-  <main>
+  <main class="book-main">
     <section>
       <h1>Book Your Trip</h1>
       <p>Ready for your next adventure? Complete the form below to request your trip with AtlasPeak Travel.</p>
@@ -100,8 +102,18 @@
       <li><a href="about.html">About</a></li>
       <li><a href="contact.html">Contact</a></li>
     </ul>
+    <form action="#" method="post">
+      <p>
+        <label for="newsletter-email">Subscribe to our newsletter</label>
+        <br>
+        <input type="email" id="newsletter-email" name="email" required placeholder="example@gmail.com">
+      </p>
+      <p>
+        <button type="submit">Subscribe</button>
+      </p>
+    </form>
     <address>
-      Email: <a href="mailto:atlaspeak@gmail.com">atlaspeak@gmail.com</a>
+      <p>Email: <a href="mailto:atlaspeak@gmail.com">atlaspeak@gmail.com</a></p>
     </address>
     <p>&copy; 2026 AtlasPeak Travel. All rights reserved.</p>
   </footer>
