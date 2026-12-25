@@ -4,43 +4,41 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>AtlasPeak Travel | About Us</title>
+  <link rel="stylesheet" href="CSS/styles.css">
+  <link rel="stylesheet" href="CSS/about.css">
 </head>
 <body>
-  <header>
+  <header class="site-header">
     <p>AtlasPeak Travel</p>
-    <nav>
-      <ul>
+    <nav class="navbar">
+      <ul class="nav-links">
         <li><a href="index.html">Home</a></li>
         <li><a href="destinations.html">Destinations</a></li>
         <li><a href="packages.html">Packages</a></li>
         <li><a href="book-a-trip.html">Book a Trip</a></li>
-        <li><a href="about.html">About</a></li>
+        <li><a href="about.html" aria-current="page">About</a></li>
         <li><a href="contact.html">Contact</a></li>
       </ul>
     </nav>
   </header>
-  <main>
+  <main class="about-main">
     <section>
       <h1>About AtlasPeak Travel</h1>
       <p>Discover Africa with AtlasPeak Travel. We help travelers explore beautiful destinations, experience different cultures, and create unforgettable memories.</p>
       <img src="images/Travellers.jpg" alt="Travelers exploring a beautiful African landscape" width="700">
     </section>
-
     <section>
       <h2>Who We Are</h2>
       <p>AtlasPeak Travel is a travel company focused on providing exciting travel experiences across Africa. We introduce travelers to amazing places, from beautiful mountains and deserts to wildlife destinations and cultural cities.</p>
     </section>
-
     <section>
       <h2>Our Mission</h2>
       <p>Our mission is to make travel easier, more enjoyable, and memorable by helping people discover the beauty, culture, and natural wonders of Africa.</p>
     </section>
-
     <section>
       <h2>Our Vision</h2>
       <p>Our vision is to become a trusted travel brand that connects people with amazing destinations and encourages responsible tourism across Africa.</p>
     </section>
-
     <section>
       <h2>Why Choose Us?</h2>
       <ul>
@@ -51,39 +49,41 @@
         <li>Memorable cultural and nature experiences</li>
       </ul>
     </section>
-
     <section>
       <h2>Our Destinations</h2>
       <p>Explore our destinations and discover the beauty of Morocco, Tanzania, Namibia, Kenya, and Ghana.</p>
       <a href="destinations.html">Explore Destinations</a>
     </section>
-
     <section>
       <h2>Start Your Adventure</h2>
       <p>Ready to discover Africa? Let AtlasPeak Travel help you plan your next journey.</p>
       <a href="book-a-trip.html">Book a Trip</a>
       <a href="contact.html">Contact Us</a>
     </section>
-
   </main>
-
   <footer>
     <p>AtlasPeak Travel</p>
     <p>Guided treks and trips across Africa.</p>
-
     <ul>
       <li><a href="destinations.html">Destinations</a></li>
       <li><a href="packages.html">Packages</a></li>
       <li><a href="about.html">About</a></li>
       <li><a href="contact.html">Contact</a></li>
     </ul>
-
+    <form action="#" method="post">
+      <p>
+        <label for="newsletter-email">Subscribe to our newsletter</label>
+        <br>
+        <input type="email" id="newsletter-email" name="email" required placeholder="example@gmail.com">
+      </p>
+      <p>
+        <button type="submit">Subscribe</button>
+      </p>
+    </form>
     <address>
-      Email: <a href="mailto:atlaspeak@gmail.com">atlaspeak@gmail.com</a>
+      <p>Email: <a href="mailto:atlaspeak@gmail.com">atlaspeak@gmail.com</a></p>
     </address>
-
     <p>&copy; 2026 AtlasPeak Travel. All rights reserved.</p>
   </footer>
-
 </body>
 </html>
